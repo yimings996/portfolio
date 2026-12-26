@@ -416,17 +416,20 @@ summary:after {
 details[open] summary:after {
   transform: translateY(2px) rotate(225deg);
 }
-details ul {
+details ul,
+.project-points {
   padding: 8px 0 8px 21px;
   max-width: 850px;
   color: var(--muted);
   font-size: 16px;
   font-weight: 400;
 }
-details li + li {
+details li + li,
+.project-points li + li {
   margin-top: 9px;
 }
-details li::marker {
+details li::marker,
+.project-points li::marker {
   color: var(--accent);
 }
 .feature {
@@ -443,29 +446,40 @@ details li::marker {
 .more-projects {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 44px 34px;
+  gap: 36px 46px;
   align-items: start;
 }
-.art {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid var(--rule);
-  background: #0f141e;
-}
-.art img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 .project-text {
-  padding-top: 23px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+.project-points {
+  margin-top: 8px;
+  line-height: 1.65;
+}
+.project-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px 20px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.project-meta .tech {
+  margin-top: 0;
+}
+.project-meta .out {
+  color: var(--accent);
+  font-size: 14px;
+}
+.project-meta .out:hover {
+  color: var(--text);
+}
+.project-meta .icon {
+  width: 16px;
+  height: 16px;
 }
 .project-text h3 {
   font-size: 21px;
-}
-.project-text .desc {
-  margin-top: 12px;
 }
 .pull {
   display: grid;
@@ -687,7 +701,8 @@ footer span {
     gap: 14px;
   }
   .more-projects {
-    gap: 34px 22px;
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 }
 @media (max-width: 700px) {
@@ -891,7 +906,6 @@ footer span {
   }
   header,
   .landscape,
-  .art,
   button,
   .raft-demo,
   footer,

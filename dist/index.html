@@ -237,37 +237,28 @@
           <div>
             <p class="date">Sep – Oct 2026</p>
             <h3>Raft key-value store</h3>
-            <p class="desc">
-              I implemented leader election and log replication in Go. I tested the store with
-              clusters of three and five nodes, disconnecting servers to check which writes survived
-              and how replicas caught up.
-            </p>
-            <ul class="tech">
-              <li>Go</li>
-              <li>Raft</li>
-              <li>RPC</li>
+            <ul class="project-points">
+              <li>
+                Built a distributed key-value store in Go with Get/Put APIs, using Raft consensus to
+                replicate writes and maintain consistent committed state across replicas.
+              </li>
+              <li>
+                Implemented leader election, heartbeat monitoring, and log reconciliation for
+                automatic leader failover and follower catch-up; coordinated concurrent requests and
+                ordered command execution using goroutines, channels, and mutexes.
+              </li>
+              <li>
+                Validated replication correctness and failure handling in simulated 3- and 5-node
+                clusters through automated tests covering concurrent requests, network partitions,
+                quorum loss, and node reconnection.
+              </li>
             </ul>
-            <div class="actions">
-              <details>
-                <summary>Technical details<span class="sr"> for Raft</span></summary>
-                <ul>
-                  <li>
-                    Built a distributed key-value store in Go with Get/Put APIs, using Raft
-                    consensus to replicate writes and maintain consistent committed state across
-                    replicas.
-                  </li>
-                  <li>
-                    Implemented leader election, heartbeat monitoring, and log reconciliation for
-                    automatic leader failover and follower catch-up; coordinated concurrent requests
-                    and ordered command execution using goroutines, channels, and mutexes.
-                  </li>
-                  <li>
-                    Validated replication correctness and failure handling in simulated 3- and
-                    5-node clusters through automated tests covering concurrent requests, network
-                    partitions, quorum loss, and node reconnection.
-                  </li>
-                </ul>
-              </details>
+            <div class="project-meta">
+              <ul class="tech">
+                <li>Go</li>
+                <li>Raft</li>
+                <li>RPC</li>
+              </ul>
               <a
                 class="out"
                 href="https://github.com/yimings996/raft-key-value-store/blob/master/src/github.com/cmu440/raft/raft.go"
@@ -346,117 +337,83 @@
         </article>
         <div class="more-projects">
           <article class="project" id="proxy">
-            <div class="art">
-              <img src="assets/proxy.svg" alt="" width="520" height="166" loading="lazy" />
-            </div>
             <div class="project-text">
               <div class="job-head">
                 <h3>Concurrent HTTP proxy</h3>
                 <span class="date">Jul 2025</span>
               </div>
-              <p class="desc">
-                Each client gets its own thread. I tested how the proxy handles simultaneous
-                requests, malformed input, and dropped connections with a 35-case regression suite.
-              </p>
-              <ul class="tech">
-                <li>C</li>
-                <li>POSIX threads</li>
-                <li>Sockets</li>
+              <ul class="project-points">
+                <li>
+                  Built a concurrent HTTP/1.0 proxy that accepts client connections, parses and
+                  forwards GET requests, streams server responses, and serves simultaneous clients
+                  with detached POSIX threads.
+                </li>
+                <li>
+                  Implemented robust I/O and error handling for malformed requests, network
+                  failures, SIGPIPE, and resource cleanup; tested correctness and race safety with a
+                  35-case regression suite.
+                </li>
               </ul>
-              <div class="actions">
-                <details>
-                  <summary>
-                    Technical details<span class="sr"> for Concurrent HTTP proxy</span>
-                  </summary>
-                  <ul>
-                    <li>
-                      Built a concurrent HTTP/1.0 proxy that accepts client connections, parses and
-                      forwards GET requests, streams server responses, and serves simultaneous
-                      clients with detached POSIX threads.
-                    </li>
-                    <li>
-                      Implemented robust I/O and error handling for malformed requests, network
-                      failures, SIGPIPE, and resource cleanup; tested correctness and race safety
-                      with a 35-case regression suite.
-                    </li>
-                  </ul>
-                </details>
+              <div class="project-meta">
+                <ul class="tech">
+                  <li>C</li>
+                  <li>POSIX threads</li>
+                  <li>Sockets</li>
+                </ul>
               </div>
             </div>
           </article>
           <article class="project" id="memory">
-            <div class="art">
-              <img src="assets/memory.svg" alt="" width="520" height="166" loading="lazy" />
-            </div>
             <div class="project-text">
               <div class="job-head">
                 <h3>Dynamic memory allocator</h3>
                 <span class="date">Jun – Jul 2025</span>
               </div>
-              <p class="desc">
-                I split free blocks into 15 size classes and changed how the allocator finds a fit.
-                Throughput went from about 100 to as many as 6,000 operations per second.
-              </p>
-              <ul class="tech">
-                <li>C</li>
-                <li>Linux</li>
+              <ul class="project-points">
+                <li>
+                  Implemented a 64-bit allocator with 15 segregated free lists, boundary-tag
+                  coalescing, splitting, and better-fit placement, sustaining up to 6,000 ops/s
+                  versus a ~100 ops/s baseline.
+                </li>
+                <li>
+                  Raised memory utilization by eliminating allocated-block footers (+9%) and
+                  introducing 16-byte mini blocks (+6%), while preserving 16-byte alignment and
+                  validating heap invariants with a custom checker.
+                </li>
               </ul>
-              <div class="actions">
-                <details>
-                  <summary>
-                    Technical details<span class="sr"> for Dynamic memory allocator</span>
-                  </summary>
-                  <ul>
-                    <li>
-                      Implemented a 64-bit allocator with 15 segregated free lists, boundary-tag
-                      coalescing, splitting, and better-fit placement, sustaining up to 6,000 ops/s
-                      versus a ~100 ops/s baseline.
-                    </li>
-                    <li>
-                      Raised memory utilization by eliminating allocated-block footers (+9%) and
-                      introducing 16-byte mini blocks (+6%), while preserving 16-byte alignment and
-                      validating heap invariants with a custom checker.
-                    </li>
-                  </ul>
-                </details>
+              <div class="project-meta">
+                <ul class="tech">
+                  <li>C</li>
+                  <li>Linux</li>
+                </ul>
               </div>
             </div>
           </article>
           <article class="project" id="planner">
-            <div class="art">
-              <img src="assets/planner.svg" alt="" width="520" height="166" loading="lazy" />
-            </div>
             <div class="project-text">
               <div class="job-head">
                 <h3>AI day planner</h3>
                 <span class="date">Mar – Apr 2026</span>
               </div>
-              <p class="desc">
-                The planner checks my calendar, travel times, and the weather before suggesting a
-                schedule. It waits for confirmation before adding events to Google Calendar.
-              </p>
-              <ul class="tech">
-                <li>Python</li>
-                <li>FastAPI</li>
-                <li>React</li>
-                <li>SQLite</li>
+              <ul class="project-points">
+                <li>
+                  Built a full-stack scheduling agent with an Anthropic tool-use/ReAct loop,
+                  integrating Google Calendar, weather, task management, and travel-time services
+                  through a FastAPI backend.
+                </li>
+                <li>
+                  Developed a React planning interface with live calendar and task views,
+                  constraint-aware scheduling, and real-time replanning as users modify deadlines,
+                  availability, or travel requirements.
+                </li>
               </ul>
-              <div class="actions">
-                <details>
-                  <summary>Technical details<span class="sr"> for AI day planner</span></summary>
-                  <ul>
-                    <li>
-                      Built a full-stack scheduling agent with an Anthropic tool-use/ReAct loop,
-                      integrating Google Calendar, weather, task management, and travel-time
-                      services through a FastAPI backend.
-                    </li>
-                    <li>
-                      Developed a React planning interface with live calendar and task views,
-                      constraint-aware scheduling, and real-time replanning as users modify
-                      deadlines, availability, or travel requirements.
-                    </li>
-                  </ul>
-                </details>
+              <div class="project-meta">
+                <ul class="tech">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>React</li>
+                  <li>SQLite</li>
+                </ul>
                 <a
                   class="out"
                   href="https://github.com/yimings996/daypanner_agent"
@@ -474,41 +431,29 @@
             </div>
           </article>
           <article class="project" id="predictor">
-            <div class="art">
-              <img src="assets/predictor.svg" alt="" width="520" height="166" loading="lazy" />
-            </div>
             <div class="project-text">
               <div class="job-head">
                 <h3>NCAA tournament predictor</h3>
                 <span class="date">Feb – Mar 2026</span>
               </div>
-              <p class="desc">
-                I trained a gradient-boosted model on 23 seasons of college basketball data. It
-                predicted 70.1% of games correctly in the 2026 men’s tournament.
-              </p>
-              <ul class="tech">
-                <li>Python</li>
-                <li>pandas</li>
-                <li>scikit-learn</li>
+              <ul class="project-points">
+                <li>
+                  Built an end-to-end ML pipeline using team statistics, tournament seeds, Massey
+                  rankings, recent form, and Four Factors features to predict NCAA Division I
+                  tournament outcomes.
+                </li>
+                <li>
+                  Trained a gradient-boosted tree model on 2003-2025 data with 3-fold
+                  cross-validation, generated predictions for 72,390 potential matchups, and
+                  achieved 70.1% accuracy on the 2026 men's tournament.
+                </li>
               </ul>
-              <div class="actions">
-                <details>
-                  <summary>
-                    Technical details<span class="sr"> for NCAA tournament predictor</span>
-                  </summary>
-                  <ul>
-                    <li>
-                      Built an end-to-end ML pipeline using team statistics, tournament seeds,
-                      Massey rankings, recent form, and Four Factors features to predict NCAA
-                      Division I tournament outcomes.
-                    </li>
-                    <li>
-                      Trained a gradient-boosted tree model on 2003-2025 data with 3-fold
-                      cross-validation, generated predictions for 72,390 potential matchups, and
-                      achieved 70.1% accuracy on the 2026 men's tournament.
-                    </li>
-                  </ul>
-                </details>
+              <div class="project-meta">
+                <ul class="tech">
+                  <li>Python</li>
+                  <li>pandas</li>
+                  <li>scikit-learn</li>
+                </ul>
                 <a
                   class="out"
                   href="https://github.com/yimings996/March-madness"
