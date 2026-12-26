@@ -1,0 +1,13 @@
+Skill icons
+
+Simple Icons: https://github.com/simple-icons/simple-icons
+Commit: c37b20d397a710fdd402aae3cb643b820b142074
+License: CC0 1.0 Universal; see simple-icons-LICENSE.txt.
+All SVGs except java.svg are unmodified Simple Icons downloads.
+
+Devicon: https://github.com/devicons/devicon
+Commit: 32fe1d3b3f36ad11f90ab94f7db59738139c2bf6
+java.svg is the unmodified java-plain.svg.
+License: MIT, copyright (c) 2015 konpa; see devicon-LICENSE.txt.
+
+Per-file immutable source URLs are in sources.json. These assets identify technologies; no affiliation or endorsement is implied. Brand trademarks belong to their respective owners.

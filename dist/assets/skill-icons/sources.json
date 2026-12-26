@@ -1,0 +1,114 @@
+{
+  "simple_icons_commit": "c37b20d397a710fdd402aae3cb643b820b142074",
+  "devicon_commit": "32fe1d3b3f36ad11f90ab94f7db59738139c2bf6",
+  "files": [
+    {
+      "name": "python",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/python.svg",
+      "bytes": 986,
+      "status": "ok"
+    },
+    {
+      "name": "rust",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/rust.svg",
+      "bytes": 4244,
+      "status": "ok"
+    },
+    {
+      "name": "go",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/go.svg",
+      "bytes": 1636,
+      "status": "ok"
+    },
+    {
+      "name": "cplusplus",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/cplusplus.svg",
+      "bytes": 764,
+      "status": "ok"
+    },
+    {
+      "name": "javascript",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/javascript.svg",
+      "bytes": 974,
+      "status": "ok"
+    },
+    {
+      "name": "pytorch",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/pytorch.svg",
+      "bytes": 451,
+      "status": "ok"
+    },
+    {
+      "name": "huggingface",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/huggingface.svg",
+      "bytes": 3027,
+      "status": "ok"
+    },
+    {
+      "name": "numpy",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/numpy.svg",
+      "bytes": 775,
+      "status": "ok"
+    },
+    {
+      "name": "pandas",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/pandas.svg",
+      "bytes": 339,
+      "status": "ok"
+    },
+    {
+      "name": "scikitlearn",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/scikitlearn.svg",
+      "bytes": 4940,
+      "status": "ok"
+    },
+    {
+      "name": "react",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/react.svg",
+      "bytes": 2926,
+      "status": "ok"
+    },
+    {
+      "name": "fastapi",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/fastapi.svg",
+      "bytes": 347,
+      "status": "ok"
+    },
+    {
+      "name": "sqlite",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/sqlite.svg",
+      "bytes": 1420,
+      "status": "ok"
+    },
+    {
+      "name": "linux",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/linux.svg",
+      "bytes": 5463,
+      "status": "ok"
+    },
+    {
+      "name": "git",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/git.svg",
+      "bytes": 426,
+      "status": "ok"
+    },
+    {
+      "name": "docker",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/docker.svg",
+      "bytes": 1765,
+      "status": "ok"
+    },
+    {
+      "name": "gnubash",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/c37b20d397a710fdd402aae3cb643b820b142074/icons/gnubash.svg",
+      "bytes": 2032,
+      "status": "ok"
+    },
+    {
+      "name": "java",
+      "url": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/java/java-plain.svg",
+      "bytes": 1477,
+      "status": "ok"
+    }
+  ]
+}
