@@ -198,21 +198,13 @@ nav a {
   display: none;
 }
 .hero {
-  overflow: hidden;
-  position: relative;
   border-bottom: 1px solid var(--rule);
 }
 .hero-inner {
-  position: relative;
-  min-height: clamp(430px, 36vw, 510px);
-  display: flex;
-  align-items: center;
-  padding-block: 64px;
+  padding-block: clamp(52px, 5.5vw, 80px);
 }
 .hero-copy {
-  position: relative;
-  z-index: 1;
-  width: min(54%, 575px);
+  max-width: 740px;
 }
 h1 {
   font-size: clamp(64px, 7.1vw, 96px);
@@ -233,7 +225,6 @@ h1 span,
   font-size: clamp(17px, 1.4vw, 19px);
   color: #c0c8d6;
   line-height: 1.7;
-  max-width: 515px;
   text-wrap: pretty;
   letter-spacing: -0.016em;
 }
@@ -260,12 +251,6 @@ h1 span,
 .social svg {
   width: 20px;
   height: 20px;
-}
-.ribbon {
-  width: 42%;
-  height: auto;
-  margin-left: auto;
-  pointer-events: none;
 }
 .section {
   padding-block: 63px;
@@ -596,9 +581,6 @@ footer span {
   nav {
     gap: 22px;
   }
-  .hero-copy {
-    width: 53%;
-  }
   .job-head {
     flex-wrap: wrap;
     gap: 6px;
@@ -637,9 +619,6 @@ footer span {
   }
   .hero-copy p {
     font-size: 16px;
-  }
-  .hero-inner {
-    min-height: 430px;
   }
   .social {
     gap: 18px;
@@ -711,9 +690,7 @@ footer span {
     padding: 6px 12px;
   }
   .hero-inner {
-    display: block;
     padding: 47px 0;
-    min-height: 0;
   }
   .hero-copy {
     width: 100%;
@@ -741,9 +718,6 @@ footer span {
   .social svg {
     width: 18px;
     height: 18px;
-  }
-  .ribbon {
-    display: none;
   }
   .section {
     padding-block: 42px;
@@ -858,7 +832,6 @@ footer span {
     color-scheme: light;
   }
   header,
-  .ribbon,
   button,
   .raft-demo,
   footer,
