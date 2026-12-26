@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101216">
-  <title>Yiming Shao — Systems & Machine Learning</title>
+  <title>Yiming Shao — Software Engineering</title>
   <meta name="description" content="Yiming Shao is a junior at Carnegie Mellon majoring in Artificial Intelligence with an additional major in Computational &amp; Applied Mathematics, with experience in distributed systems, proof search, and LLM security.">
-  <meta property="og:title" content="Yiming Shao — Systems & Machine Learning">
+  <meta property="og:title" content="Yiming Shao — Software Engineering">
   <meta property="og:description" content="Artificial Intelligence at Carnegie Mellon’s School of Computer Science, with an additional major in Computational &amp; Applied Mathematics. Research, systems projects, and machine learning.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yiming-shao-portfolio.purple-eft-4391.chatgpt.site">
@@ -30,8 +30,9 @@
         <div class="hero-layout">
           <div class="intro-copy">
             <h1 id="intro-title">Yiming Shao<span class="name-period">.</span></h1>
-            <p class="hero-bio">Hi, I’m Yiming Shao. I’m a junior in Carnegie Mellon University’s School of Computer Science (SCS). I’m majoring in Artificial Intelligence with an additional major in Computational &amp; Applied Mathematics. I enjoy building distributed systems, improving search algorithms, and developing tools for training and evaluating language models. In my free time, I like traveling, reading, and playing the French horn.</p>
+            <p class="hero-bio">Hi, I’m Yiming Shao. I’m a junior in Carnegie Mellon University’s School of Computer Science (SCS). I’m majoring in Artificial Intelligence with an additional major in Computational &amp; Applied Mathematics. I’m looking for a software engineering internship for summer 2027. I’m especially interested in distributed systems and ML infrastructure. In my free time, I like traveling, reading, and playing the French horn.</p>
             <div class="intro-links">
+              <a href="https://github.com/yimings996">GitHub</a>
               <a href="mailto:yimings2@andrew.cmu.edu">Email <span aria-hidden="true">↗</span></a>
               <a href="https://linkedin.com/in/yiming-shao" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
               <a href="assets/Yiming_Shao_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span><span class="sr-only"> (PDF, opens in a new tab)</span></a>
@@ -84,6 +85,7 @@
       <div class="project-copy"><p class="project-date">Sep — Oct 2026</p><h3>Raft-backed key-value store</h3>
         <p>I built a key-value store in Go with Get/Put APIs and Raft consensus. It replicates writes across servers, elects a new leader after a failure, and brings lagging replicas back up to date.</p><p class="tech-line">Go <span aria-hidden="true">/</span> Raft <span aria-hidden="true">/</span> Concurrency</p>
         <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built a distributed key-value store in Go with Get/Put APIs, using Raft consensus to replicate writes and maintain consistent committed state across replicas.</li><li>Implemented leader election, heartbeat monitoring, and log reconciliation for automatic leader failover and follower catch-up; coordinated concurrent requests and ordered command execution using goroutines, channels, and mutexes.</li><li>Validated replication correctness and failure handling in simulated 3- and 5-node clusters through automated tests covering concurrent requests, network partitions, quorum loss, and node reconnection.</li></ul></div></details>
+        <a href="https://github.com/yimings996/raft-key-value-store/blob/master/src/github.com/cmu440/raft/raft.go">Source on GitHub</a>
       </div>
     </article>
 <article class="project-entry">
@@ -102,6 +104,7 @@
       <div class="project-copy"><p class="project-date">Feb — Mar 2026</p><h3>NCAA tournament predictor</h3>
         <p>I built a model to predict NCAA Division I tournament outcomes using team statistics, tournament seeds, Massey rankings, recent form, and Four Factors features.</p><p class="tech-line">Python <span aria-hidden="true">/</span> pandas <span aria-hidden="true">/</span> NumPy <span aria-hidden="true">/</span> scikit-learn</p>
         <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built an end-to-end ML pipeline using team statistics, tournament seeds, Massey rankings, recent form, and Four Factors features to predict NCAA Division I tournament outcomes.</li><li>Trained a gradient-boosted tree model on 2003-2025 data with 3-fold cross-validation, generated predictions for 72,390 potential matchups, and achieved 70.1% accuracy on the 2026 men&#x27;s tournament.</li></ul></div></details>
+        <a href="https://github.com/yimings996/March-madness">Source on GitHub</a>
       </div>
     </article>
 <article class="project-entry">
@@ -120,6 +123,7 @@
       <div class="project-copy"><p class="project-date">Mar — Apr 2026</p><h3>AI day planner</h3>
         <p>I built a scheduling agent that plans around calendar events, deadlines, availability, and travel time. The schedule updates as users change their constraints.</p><p class="tech-line">Python <span aria-hidden="true">/</span> React <span aria-hidden="true">/</span> FastAPI <span aria-hidden="true">/</span> SQLite</p>
         <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built a full-stack scheduling agent with an Anthropic tool-use/ReAct loop, integrating Google Calendar, weather, task management, and travel-time services through a FastAPI backend.</li><li>Developed a React planning interface with live calendar and task views, constraint-aware scheduling, and real-time replanning as users modify deadlines, availability, or travel requirements.</li></ul></div></details>
+        <a href="https://github.com/yimings996/daypanner_agent">Source on GitHub</a>
       </div>
     </article>
 <article class="project-entry">
@@ -173,7 +177,7 @@
         <div class="section-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="education-title">Education</h2></div>
         <div class="education-row">
           <div><h3>Carnegie Mellon University</h3><p>School of Computer Science (SCS)</p><p>B.S. in Artificial Intelligence</p><p>Additional major in Computational &amp; Applied Mathematics</p><p class="muted">Aug 2024 — May 2028 (expected)</p></div>
-          <div class="education-meta"><span class="mono-label">GPA</span><p class="education-gpa">3.73 <span>/ 4.0</span></p><p>Dean’s List, 4 semesters</p></div>
+          <div class="education-meta"><span class="mono-label">GPA</span><p class="education-gpa">3.73 <span>/ 4.0</span></p><p>Dean’s List, 5 semesters</p></div>
           <p class="coursework">Coursework: Computer Systems, Data Structures & Algorithms, Software Engineering, Functional Programming, Theoretical Computer Science, AI & ML, Probability & Computing, Linear Algebra, Data Analysis, Discrete Math.</p>
         </div>
       </section>
