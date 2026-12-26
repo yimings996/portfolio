@@ -1,193 +1,981 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#101216">
-  <title>Yiming Shao — Software Engineering</title>
-  <meta name="description" content="Yiming Shao is a junior at Carnegie Mellon majoring in Artificial Intelligence with an additional major in Computational &amp; Applied Mathematics, with experience in distributed systems, proof search, and LLM security.">
-  <meta property="og:title" content="Yiming Shao — Software Engineering">
-  <meta property="og:description" content="Artificial Intelligence at Carnegie Mellon’s School of Computer Science, with an additional major in Computational &amp; Applied Mathematics. Research, systems projects, and machine learning.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yiming-shao-portfolio.purple-eft-4391.chatgpt.site">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="style.css">
-  <script src="hero.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-shell" id="top">
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Yiming Shao, home">ys<span aria-hidden="true">.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
-        <a class="resume-nav" href="assets/Yiming_Shao_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span><span class="sr-only"> (PDF, opens in a new tab)</span></a>
-      </nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#090c12" />
+    <title>Yiming Shao — Software Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="Yiming Shao, Carnegie Mellon AI student seeking a summer 2027 software engineering internship. Distributed systems, Rust proof search, and ML infrastructure."
+    />
+    <meta property="og:title" content="Yiming Shao — Software Engineering" />
+    <meta
+      property="og:description"
+      content="My work on distributed systems, proof search, and ML infrastructure at Carnegie Mellon."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/inter.woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="raft.css" />
+    <script src="hero.js" defer></script>
+    <script src="site.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="mark" href="#top" aria-label="Yiming Shao, home"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 54 34"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M2 4h7l6 12L25 4h8L18 22l-3 8H8l3-9Z" fill="#f2f5fc" />
+            <path
+              d="M52 4H36l-8 9c-2 3-1 6 3 6h9l-4 5H22l-5 6h21c2 0 3-1 4-2l6-8c2-3 1-6-3-6H35l4-5h9Z"
+              fill="#a2b6ff"
+            /></svg
+        ></a>
+        <nav aria-label="Main">
+          <a href="#experience">Experience</a><a href="#projects">Projects</a
+          ><a href="#skills">Skills</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <a
+          class="out nav-pdf"
+          href="assets/Yiming_Shao_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+            <path d="M14 2v6h6M8 12h8M8 16h6" /></svg
+          >Resume</a
+        >
+        <button id="menu" aria-label="Menu" aria-expanded="false" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 7h18M3 17h18" />
+          </svg>
+        </button>
+      </div>
     </header>
     <main id="main">
-      <section class="intro" aria-labelledby="intro-title">
-        <div class="hero-layout">
-          <div class="intro-copy">
-            <h1 id="intro-title">Yiming Shao<span class="name-period">.</span></h1>
-            <p class="hero-bio">Hi, I’m Yiming Shao. I’m a junior in Carnegie Mellon University’s School of Computer Science (SCS). I’m majoring in Artificial Intelligence with an additional major in Computational &amp; Applied Mathematics. I’m looking for a software engineering internship for summer 2027. I’m especially interested in distributed systems and ML infrastructure. In my free time, I like traveling, reading, and playing the French horn.</p>
-            <div class="intro-links">
-              <a href="https://github.com/yimings996">GitHub</a>
-              <a href="mailto:yimings2@andrew.cmu.edu">Email <span aria-hidden="true">↗</span></a>
-              <a href="https://linkedin.com/in/yiming-shao" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-              <a href="assets/Yiming_Shao_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span><span class="sr-only"> (PDF, opens in a new tab)</span></a>
+      <section class="hero" aria-labelledby="name">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <h1 id="name">Yiming Shao<span>.</span></h1>
+            <p>
+              I’m a junior at <strong>Carnegie Mellon</strong> studying AI and computational math. I
+              work on distributed systems and ML infrastructure.
+            </p>
+            <p>
+              I’m looking for a <strong>software engineering internship</strong> in
+              <strong>summer 2027</strong>.
+            </p>
+            <div class="social">
+              <a
+                class="out"
+                href="https://github.com/yimings996"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                  /></svg
+                >GitHub</a
+              ><a
+                class="out"
+                href="https://www.linkedin.com/in/yiming-shao/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect
+                    width="21"
+                    height="21"
+                    x="1.5"
+                    y="1.5"
+                    rx="2"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <path
+                    fill="var(--bg)"
+                    stroke="none"
+                    d="M5 9h3v10H5zm5 0h3v1.4c.6-1 1.7-1.7 3.1-1.7 3 0 3.4 1.9 3.4 4.5V19h-3v-5.1c0-1.2 0-2.5-1.6-2.5s-1.9 1.3-1.9 2.5V19h-3z"
+                  />
+                  <circle fill="var(--bg)" stroke="none" cx="6.5" cy="5.9" r="1.7" /></svg
+                >LinkedIn</a
+              ><a href="mailto:yimings2@andrew.cmu.edu"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="m3 6 9 7 9-7" /></svg
+                >Email</a
+              >
             </div>
           </div>
-          <figure class="hero-visual">
-            <img class="hero-fallback" src="assets/kinetic-hero-fallback.svg" alt="Blue and violet particles forming a three-dimensional knot" width="480" height="480" fetchpriority="high">
-            <canvas id="hero-canvas" aria-hidden="true"></canvas>
-            <button id="motion-toggle" type="button" aria-label="Pause animation" aria-pressed="false">
-              <svg class="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10M13 5v10"/></svg>
-              <svg class="play-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 8 6-8 6Z"/></svg>
-            </button>
-          </figure>
+          <div class="landscape" aria-hidden="true"><canvas id="terrain"></canvas></div>
+          <button id="motion-toggle" aria-label="Pause animation" hidden>
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path d="M8 6v12m8-12v12" />
+              <path d="m7 5 11 7-11 7Z" />
+            </svg>
+          </button>
         </div>
       </section>
-
-      <section class="section" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="experience-title">Experience</h2></div>
-        <article class="experience-entry">
-      <div class="entry-date"><span class="current-dot" aria-hidden="true"></span>Aug 2026 — Present</div>
-      <div class="entry-content"><h3>Research Assistant — LLM Systems &amp; Security</h3><p class="role">Carnegie Mellon University · Nihar Shah Lab</p>
-        <ul class="work-points"><li>Built an ML experiment service with an authenticated HTTP API and CLI, enabling remote submission of fine-tuning jobs to Slurm and retrieval of evaluation results.</li><li>Developed Python tooling for QLoRA fine-tuning and batch inference with Qwen3-8B; automated checkpoint recovery and post-training evaluation to resume interrupted experiments and reduce manual review.</li><li>Designed and conducted controlled experiments to test whether backdoor attacks can induce LLMs to leak protected information through steganographic encoding in model outputs.</li></ul>
-        <p class="tech-line">Python <span aria-hidden="true">/</span> PyTorch <span aria-hidden="true">/</span> Hugging Face <span aria-hidden="true">/</span> Slurm</p>
-      </div>
-    </article>
-<article class="experience-entry">
-      <div class="entry-date">May — Aug 2026</div>
-      <div class="entry-content"><h3>Software Engineering Intern</h3><p class="role">Carnegie Mellon University · Canonical</p>
-        <ul class="work-points"><li>Replaced recursive DFS in Canonical, a ~10K-line mathematical proof-search engine, with a heap-backed work queue supporting backtracking, completion tracking, and cooperative cancellation; expanded search capacity from solving 1,598-step proofs to 4,096-step proofs in controlled tests.</li><li>Implemented union-find decomposition and dependency-aware scheduling to reduce redundant search across independent tasks; increased fixed-budget solve rate from 15% to 21% across 300 sampled proof-search tasks.</li><li>Developed a JavaScript debugging interface to help developers diagnose search errors by visualizing how the Rust backend grouped proof goals into independent tasks.</li></ul>
-        <p class="tech-line">Rust <span aria-hidden="true">/</span> JavaScript <span aria-hidden="true">/</span> Search algorithms</p>
-      </div>
-    </article>
-
+      <section id="experience" class="wrap section" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <article class="job">
+          <div class="cmu" aria-hidden="true">CMU</div>
+          <div class="job-text">
+            <div class="job-head">
+              <h3>Software Engineering Intern</h3>
+              <span class="date">May – Aug 2026</span>
+            </div>
+            <p class="org">Carnegie Mellon University</p>
+            <p class="desc">
+              I worked on Canonical, a proof search engine written in Rust. I changed how it
+              schedules independent proof goals, raising the solve rate from
+              <strong>15% to 21%</strong> on 300 tasks with the same search budget.
+            </p>
+            <ul class="tech">
+              <li>Rust</li>
+              <li>JavaScript</li>
+              <li>Rayon</li>
+            </ul>
+            <div class="actions">
+              <details>
+                <summary>
+                  Technical details<span class="sr"> for Software Engineering Intern</span>
+                </summary>
+                <ul class="work-points">
+                  <li>
+                    Replaced recursive DFS in Canonical, a ~10K-line mathematical proof-search
+                    engine, with a heap-backed work queue supporting backtracking, completion
+                    tracking, and cooperative cancellation; expanded search capacity from solving
+                    1,598-step proofs to 4,096-step proofs in controlled tests.
+                  </li>
+                  <li>
+                    Implemented union-find decomposition and dependency-aware scheduling to reduce
+                    redundant search across independent tasks; increased fixed-budget solve rate
+                    from 15% to 21% across 300 sampled proof-search tasks.
+                  </li>
+                  <li>
+                    Developed a JavaScript debugging interface to help developers diagnose search
+                    errors by visualizing how the Rust backend grouped proof goals into independent
+                    tasks.
+                  </li>
+                </ul>
+              </details>
+              <a
+                class="out"
+                href="https://github.com/chasenorman/Canonical/pull/13"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="6" cy="5" r="2" />
+                  <circle cx="6" cy="19" r="2" />
+                  <circle cx="18" cy="19" r="2" />
+                  <path d="M6 7v10m6-12h3a3 3 0 0 1 3 3v9M15 2l-3 3 3 3" /></svg
+                >Pull request #13</a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <div class="cmu" aria-hidden="true">CMU</div>
+          <div class="job-text">
+            <div class="job-head">
+              <h3>Research Assistant</h3>
+              <span class="date">Aug 2026 – Present</span>
+            </div>
+            <p class="org">Nihar Shah Lab · Carnegie Mellon University</p>
+            <p class="desc">
+              I built an API and a command-line tool for launching fine-tuning jobs on Slurm. If a
+              run gets interrupted, my Python tooling picks it up from the last checkpoint and
+              evaluates the model when training finishes.
+            </p>
+            <ul class="tech">
+              <li>Python</li>
+              <li>PyTorch</li>
+              <li>Slurm</li>
+              <li>Hugging Face</li>
+            </ul>
+            <div class="actions">
+              <details>
+                <summary>Technical details<span class="sr"> for Research Assistant</span></summary>
+                <ul class="work-points">
+                  <li>
+                    Built an ML experiment service with an authenticated HTTP API and CLI, enabling
+                    remote submission of fine-tuning jobs to Slurm and retrieval of evaluation
+                    results.
+                  </li>
+                  <li>
+                    Developed Python tooling for QLoRA fine-tuning and batch inference with
+                    Qwen3-8B; automated checkpoint recovery and post-training evaluation to resume
+                    interrupted experiments and reduce manual review.
+                  </li>
+                  <li>
+                    Designed and conducted controlled experiments to test whether backdoor attacks
+                    can induce LLMs to leak protected information through steganographic encoding in
+                    model outputs.
+                  </li>
+                </ul>
+              </details>
+            </div>
+          </div>
+        </article>
       </section>
-
-      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="projects-title">Selected projects</h2><span class="section-note">2025 — 2026</span></div>
-        <article class="project-entry">
-      <figure class="project-visual raft-visual"><svg viewBox="0 0 300 190" role="img" aria-labelledby="raft-title raft-desc">
-              <title id="raft-title">Raft replication schematic</title><desc id="raft-desc">A leader replicates log entries to two followers.</desc>
-              <g class="diagram-lines"><path d="M150 66V94H67V116M150 94H233V116"/><path d="M67 153V170H233V153" stroke-dasharray="3 5"/></g>
-              <rect class="diagram-node active-node" x="107" y="28" width="86" height="38" rx="3"/><text class="diagram-text active-text" x="150" y="51">LEADER</text>
-              <rect class="diagram-node" x="24" y="116" width="86" height="37" rx="3"/><text class="diagram-text" x="67" y="139">FOLLOWER</text>
-              <rect class="diagram-node" x="190" y="116" width="86" height="37" rx="3"/><text class="diagram-text" x="233" y="139">FOLLOWER</text>
-              <circle class="diagram-signal" cx="150" cy="94" r="3"/>
-              <text class="diagram-note" x="150" y="185">replicated log / shared state</text>
-            </svg>
-        <figcaption><span class="figure-index">01</span><span>Distributed systems</span></figcaption>
-      </figure>
-      <div class="project-copy"><p class="project-date">Sep — Oct 2026</p><h3>Raft-backed key-value store</h3>
-        <p>I built a key-value store in Go with Get/Put APIs and Raft consensus. It replicates writes across servers, elects a new leader after a failure, and brings lagging replicas back up to date.</p><p class="tech-line">Go <span aria-hidden="true">/</span> Raft <span aria-hidden="true">/</span> Concurrency</p>
-        <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built a distributed key-value store in Go with Get/Put APIs, using Raft consensus to replicate writes and maintain consistent committed state across replicas.</li><li>Implemented leader election, heartbeat monitoring, and log reconciliation for automatic leader failover and follower catch-up; coordinated concurrent requests and ordered command execution using goroutines, channels, and mutexes.</li><li>Validated replication correctness and failure handling in simulated 3- and 5-node clusters through automated tests covering concurrent requests, network partitions, quorum loss, and node reconnection.</li></ul></div></details>
-        <a href="https://github.com/yimings996/raft-key-value-store/blob/master/src/github.com/cmu440/raft/raft.go">Source on GitHub</a>
-      </div>
-    </article>
-<article class="project-entry">
-      <figure class="project-visual predictor-visual"><svg viewBox="0 0 300 190" role="img" aria-labelledby="predictor-title predictor-desc">
-  <title id="predictor-title">Tournament prediction pipeline</title><desc id="predictor-desc">Team statistics, seeds, and rankings feed a gradient-boosted model to predict tournament outcomes.</desc>
-  <g class="diagram-lines"><path d="M86 40H108V95H129M86 95H129M86 150H108V95M192 95H221"/></g>
-  <rect class="diagram-node" x="20" y="24" width="66" height="32" rx="3"/><text class="diagram-text" x="53" y="44">TEAM STATS</text>
-  <rect class="diagram-node" x="20" y="79" width="66" height="32" rx="3"/><text class="diagram-text" x="53" y="99">SEEDS</text>
-  <rect class="diagram-node" x="20" y="134" width="66" height="32" rx="3"/><text class="diagram-text" x="53" y="154">RANKINGS</text>
-  <rect class="diagram-node active-node" x="129" y="67" width="63" height="56" rx="3"/><text class="diagram-text active-text" x="160" y="91">BOOSTED</text><text class="diagram-text active-text" x="160" y="104">TREES</text>
-  <rect class="diagram-node" x="221" y="78" width="60" height="34" rx="3"/><text class="diagram-text" x="251" y="99">P(WIN)</text>
-  <text class="diagram-note" x="160" y="181">features → model → prediction</text>
-</svg>
-        <figcaption><span class="figure-index">02</span><span>Machine learning</span></figcaption>
-      </figure>
-      <div class="project-copy"><p class="project-date">Feb — Mar 2026</p><h3>NCAA tournament predictor</h3>
-        <p>I built a model to predict NCAA Division I tournament outcomes using team statistics, tournament seeds, Massey rankings, recent form, and Four Factors features.</p><p class="tech-line">Python <span aria-hidden="true">/</span> pandas <span aria-hidden="true">/</span> NumPy <span aria-hidden="true">/</span> scikit-learn</p>
-        <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built an end-to-end ML pipeline using team statistics, tournament seeds, Massey rankings, recent form, and Four Factors features to predict NCAA Division I tournament outcomes.</li><li>Trained a gradient-boosted tree model on 2003-2025 data with 3-fold cross-validation, generated predictions for 72,390 potential matchups, and achieved 70.1% accuracy on the 2026 men&#x27;s tournament.</li></ul></div></details>
-        <a href="https://github.com/yimings996/March-madness">Source on GitHub</a>
-      </div>
-    </article>
-<article class="project-entry">
-      <figure class="project-visual planner-visual"><svg viewBox="0 0 300 190" role="img" aria-labelledby="planner-title planner-desc">
-              <title id="planner-title">Planning agent schematic</title><desc id="planner-desc">A planning loop connects calendar, task, and travel information.</desc>
-              <g class="diagram-lines"><path d="M79 51H112M188 51H221M150 70V110M68 142H112M188 142H232"/><path d="M244 69V101H186" stroke-dasharray="3 5"/></g>
-              <rect class="diagram-node" x="18" y="32" width="61" height="38" rx="3"/><text class="diagram-text" x="49" y="55">TASKS</text>
-              <rect class="diagram-node active-node" x="112" y="32" width="76" height="38" rx="3"/><text class="diagram-text active-text" x="150" y="55">AGENT</text>
-              <rect class="diagram-node" x="221" y="32" width="61" height="38" rx="3"/><text class="diagram-text" x="251" y="55">PLAN</text>
-              <rect class="diagram-node" x="112" y="110" width="76" height="38" rx="3"/><text class="diagram-text" x="150" y="133">TOOLS</text>
-              <text class="diagram-note" x="48" y="146">CAL</text><text class="diagram-note" x="258" y="146">TRAVEL</text>
-              <text class="diagram-note" x="150" y="181">observe / plan / revise</text>
-            </svg>
-        <figcaption><span class="figure-index">03</span><span>AI applications</span></figcaption>
-      </figure>
-      <div class="project-copy"><p class="project-date">Mar — Apr 2026</p><h3>AI day planner</h3>
-        <p>I built a scheduling agent that plans around calendar events, deadlines, availability, and travel time. The schedule updates as users change their constraints.</p><p class="tech-line">Python <span aria-hidden="true">/</span> React <span aria-hidden="true">/</span> FastAPI <span aria-hidden="true">/</span> SQLite</p>
-        <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built a full-stack scheduling agent with an Anthropic tool-use/ReAct loop, integrating Google Calendar, weather, task management, and travel-time services through a FastAPI backend.</li><li>Developed a React planning interface with live calendar and task views, constraint-aware scheduling, and real-time replanning as users modify deadlines, availability, or travel requirements.</li></ul></div></details>
-        <a href="https://github.com/yimings996/daypanner_agent">Source on GitHub</a>
-      </div>
-    </article>
-<article class="project-entry">
-      <figure class="project-visual proxy-visual"><svg viewBox="0 0 300 190" role="img" aria-labelledby="proxy-title proxy-desc">
-  <title id="proxy-title">Concurrent HTTP proxy</title><desc id="proxy-desc">Multiple clients connect to a proxy that forwards HTTP requests to an upstream server.</desc>
-  <g class="diagram-lines"><path d="M79 42H101V94H126M79 94H126M79 146H101V94M190 94H222"/><path d="M222 109H190" stroke-dasharray="3 4"/></g>
-  <rect class="diagram-node" x="17" y="27" width="62" height="30" rx="3"/><text class="diagram-text" x="48" y="46">CLIENT 1</text>
-  <rect class="diagram-node" x="17" y="79" width="62" height="30" rx="3"/><text class="diagram-text" x="48" y="98">CLIENT 2</text>
-  <rect class="diagram-node" x="17" y="131" width="62" height="30" rx="3"/><text class="diagram-text" x="48" y="150">CLIENT 3</text>
-  <rect class="diagram-node active-node" x="126" y="67" width="64" height="56" rx="3"/><text class="diagram-text active-text" x="158" y="91">HTTP</text><text class="diagram-text active-text" x="158" y="104">PROXY</text>
-  <rect class="diagram-node" x="222" y="77" width="61" height="42" rx="3"/><text class="diagram-text" x="252" y="102">SERVER</text>
-  <text class="diagram-note" x="157" y="152">detached threads</text><text class="diagram-note" x="150" y="181">parse / forward / stream</text>
-</svg>
-        <figcaption><span class="figure-index">04</span><span>Networking</span></figcaption>
-      </figure>
-      <div class="project-copy"><p class="project-date">Jul 2025</p><h3>Concurrent HTTP proxy</h3>
-        <p>I built an HTTP/1.0 proxy in C that parses and forwards GET requests, streams server responses, and handles simultaneous clients with detached POSIX threads.</p><p class="tech-line">C <span aria-hidden="true">/</span> POSIX Threads <span aria-hidden="true">/</span> Sockets <span aria-hidden="true">/</span> Linux</p>
-        <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Built a concurrent HTTP/1.0 proxy that accepts client connections, parses and forwards GET requests, streams server responses, and serves simultaneous clients with detached POSIX threads.</li><li>Implemented robust I/O and error handling for malformed requests, network failures, SIGPIPE, and resource cleanup; tested correctness and race safety with a 35-case regression suite.</li></ul></div></details>
-      </div>
-    </article>
-<article class="project-entry">
-      <figure class="project-visual memory-visual"><svg viewBox="0 0 300 190" role="img" aria-labelledby="memory-title memory-desc">
-              <title id="memory-title">Memory allocation schematic</title><desc id="memory-desc">Adjacent free blocks are coalesced into a larger free block.</desc>
-              <text class="diagram-note left-note" x="26" y="33">HEAP</text>
-              <rect class="diagram-node" x="26" y="46" width="51" height="35" rx="2"/><rect class="diagram-node active-node" x="81" y="46" width="43" height="35" rx="2"/><rect class="diagram-node active-node" x="128" y="46" width="43" height="35" rx="2"/><rect class="diagram-node" x="175" y="46" width="98" height="35" rx="2"/>
-              <text class="diagram-text" x="52" y="68">USED</text><text class="diagram-text active-text" x="126" y="68">FREE</text><text class="diagram-text" x="224" y="68">USED</text>
-              <path class="diagram-lines" d="M126 91V111M122 107L126 111L130 107"/>
-              <rect class="diagram-node" x="26" y="122" width="51" height="35" rx="2"/><rect class="diagram-node active-node" x="81" y="122" width="90" height="35" rx="2"/><rect class="diagram-node" x="175" y="122" width="98" height="35" rx="2"/>
-              <text class="diagram-text active-text" x="126" y="144">COALESCED</text><text class="diagram-note" x="150" y="183">16-byte alignment / 15 free lists</text>
-            </svg>
-        <figcaption><span class="figure-index">05</span><span>Systems programming</span></figcaption>
-      </figure>
-      <div class="project-copy"><p class="project-date">Jun — Jul 2025</p><h3>Dynamic memory allocator</h3>
-        <p>I wrote a 64-bit allocator in C using 15 segregated free lists, boundary-tag coalescing, block splitting, and better-fit placement to reuse memory efficiently.</p><p class="tech-line">C <span aria-hidden="true">/</span> Linux <span aria-hidden="true">/</span> Memory management</p>
-        <details><summary>Technical details <span class="expand-icon" aria-hidden="true">+</span></summary><div class="details-body"><ul class="project-bullets"><li>Implemented a 64-bit allocator with 15 segregated free lists, boundary-tag coalescing, splitting, and better-fit placement, sustaining up to 6,000 ops/s versus a ~100 ops/s baseline.</li><li>Raised memory utilization by eliminating allocated-block footers (+9%) and introducing 16-byte mini blocks (+6%), while preserving 16-byte alignment and validating heap invariants with a custom checker.</li></ul></div></details>
-      </div>
-    </article>
-
-      </section>
-
-      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="skills-title">Technical skills</h2></div>
-        <div class="skills-panel"><div class="skill-row skill-row--languages"><h3 class="skill-category"><span class="category-dot" aria-hidden="true"></span>Languages</h3><ul class="skill-track"><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/python.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Python</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/rust.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Rust</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/go.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Go</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/cplusplus.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">C / C++</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/java.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Java</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/javascript.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">JavaScript</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="12" cy="5" rx="7.5" ry="3"/><path d="M4.5 5v14c0 4 15 4 15 0V5M4.5 12c0 4 15 4 15 0"/></svg></span><span class="skill-name">SQL</span></li></ul></div>
-<div class="skill-row skill-row--ml"><h3 class="skill-category"><span class="category-dot" aria-hidden="true"></span>ML &amp; AI</h3><ul class="skill-track"><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/pytorch.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">PyTorch</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/huggingface.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Transformers</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/numpy.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">NumPy</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/pandas.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">pandas</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/scikitlearn.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">scikit-learn</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><span class="skill-glyph">Q<span class="glyph-sub">L</span></span></span><span class="skill-name">QLoRA</span></li></ul></div>
-<div class="skill-row skill-row--web"><h3 class="skill-category"><span class="category-dot" aria-hidden="true"></span>Web &amp; APIs</h3><ul class="skill-track"><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/javascript.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">JavaScript</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/react.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">React</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/fastapi.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">FastAPI</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 8h18M8 12l-3 3 3 3M16 12l3 3-3 3M13 11l-2 8"/></svg></span><span class="skill-name">HTTP APIs</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/sqlite.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">SQLite</span></li></ul></div>
-<div class="skill-row skill-row--systems"><h3 class="skill-category"><span class="category-dot" aria-hidden="true"></span>Systems</h3><ul class="skill-track"><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/linux.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Linux</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/git.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Git</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/docker.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Docker</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="assets/skill-icons/gnubash.svg" alt="" width="24" height="24" loading="lazy"></span><span class="skill-name">Bash</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="5" rx="1"/><rect x="3" y="10" width="18" height="5" rx="1"/><rect x="3" y="17" width="18" height="5" rx="1"/><path d="M6 5.5h2M6 12.5h2M6 19.5h2"/></svg></span><span class="skill-name">Slurm</span></li><li class="skill-item"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="4" cy="20" r="2"/><circle cx="12" cy="20" r="2"/><circle cx="20" cy="20" r="2"/><path d="M12 6v5M4 18v-7h16v7M12 11v7"/></svg></span><span class="skill-name">Rayon</span></li></ul></div>
-</div>
-      </section>
-
-      <section class="section education-section" id="education" aria-labelledby="education-title">
-        <div class="section-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="education-title">Education</h2></div>
-        <div class="education-row">
-          <div><h3>Carnegie Mellon University</h3><p>School of Computer Science (SCS)</p><p>B.S. in Artificial Intelligence</p><p>Additional major in Computational &amp; Applied Mathematics</p><p class="muted">Aug 2024 — May 2028 (expected)</p></div>
-          <div class="education-meta"><span class="mono-label">GPA</span><p class="education-gpa">3.73 <span>/ 4.0</span></p><p>Dean’s List, 5 semesters</p></div>
-          <p class="coursework">Coursework: Computer Systems, Data Structures & Algorithms, Software Engineering, Functional Programming, Theoretical Computer Science, AI & ML, Probability & Computing, Linear Algebra, Data Analysis, Discrete Math.</p>
+      <section id="projects" class="wrap section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected projects</h2>
+        <article class="feature" id="raft">
+          <div>
+            <p class="date">Sep – Oct 2026</p>
+            <h3>Raft key-value store</h3>
+            <p class="desc">
+              I implemented leader election and log replication in Go. I tested the store with
+              clusters of three and five nodes, disconnecting servers to check which writes survived
+              and how replicas caught up.
+            </p>
+            <ul class="tech">
+              <li>Go</li>
+              <li>Raft</li>
+              <li>RPC</li>
+            </ul>
+            <div class="actions">
+              <details>
+                <summary>Technical details<span class="sr"> for Raft</span></summary>
+                <ul>
+                  <li>
+                    Built a distributed key-value store in Go with Get/Put APIs, using Raft
+                    consensus to replicate writes and maintain consistent committed state across
+                    replicas.
+                  </li>
+                  <li>
+                    Implemented leader election, heartbeat monitoring, and log reconciliation for
+                    automatic leader failover and follower catch-up; coordinated concurrent requests
+                    and ordered command execution using goroutines, channels, and mutexes.
+                  </li>
+                  <li>
+                    Validated replication correctness and failure handling in simulated 3- and
+                    5-node clusters through automated tests covering concurrent requests, network
+                    partitions, quorum loss, and node reconnection.
+                  </li>
+                </ul>
+              </details>
+              <a
+                class="out"
+                href="https://github.com/yimings996/raft-key-value-store/blob/master/src/github.com/cmu440/raft/raft.go"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                  /></svg
+                >Raft source</a
+              >
+            </div>
+          </div>
+          <div class="raft-demo" role="group" aria-label="Raft diagram">
+            <div class="raft-top">
+              <span class="raft-heading">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M8 6 4 13M12 6l4 7M6 15h8" />
+                  <circle cx="10" cy="4" r="2.4" />
+                  <circle cx="4" cy="15" r="2.4" />
+                  <circle cx="16" cy="15" r="2.4" />
+                </svg>
+                Raft replication
+              </span>
+              <span class="raft-term">Term 1</span>
+              <button
+                class="raft-reset"
+                type="button"
+                aria-label="Reset simulation"
+                title="Reset simulation"
+                hidden
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 7a7 7 0 1 1 0 6M4 2v5h5" />
+                </svg>
+              </button>
+            </div>
+            <div class="raft-stage">
+              <svg
+                class="raft-wires"
+                viewBox="0 0 300 45"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path d="M150 45V20Q150 10 140 10H60Q50 10 50 20V45" />
+                <path d="M150 45V20Q150 10 160 10H240Q250 10 250 20V45" />
+              </svg>
+              <div class="raft-network">
+                <div class="raft-server">
+                  <strong>Node 1</strong><span>Follower</span>
+                  <div class="raft-log"><b>1</b><b>2</b><b></b><b></b></div>
+                </div>
+                <div class="raft-server raft-leader">
+                  <strong>Node 2</strong><span>Leader</span>
+                  <div class="raft-log"><b>1</b><b>2</b><b></b><b></b></div>
+                </div>
+                <div class="raft-server">
+                  <strong>Node 3</strong><span>Follower</span>
+                  <div class="raft-log"><b>1</b><b>2</b><b></b><b></b></div>
+                </div>
+              </div>
+            </div>
+            <p class="raft-state" role="status" aria-atomic="true">
+              A write commits once two of three nodes agree.
+            </p>
+            <div class="raft-actions" hidden>
+              <button class="raft-write" type="button">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>Write
+              </button>
+              <button class="raft-fail" type="button">Fail leader</button>
+              <button class="raft-restore" type="button" disabled>Restore</button>
+            </div>
+          </div>
+        </article>
+        <div class="more-projects">
+          <article class="project" id="proxy">
+            <div class="art">
+              <img src="assets/proxy.svg" alt="" width="520" height="166" loading="lazy" />
+            </div>
+            <div class="project-text">
+              <div class="job-head">
+                <h3>Concurrent HTTP proxy</h3>
+                <span class="date">Jul 2025</span>
+              </div>
+              <p class="desc">
+                Each client gets its own thread. I tested how the proxy handles simultaneous
+                requests, malformed input, and dropped connections with a 35-case regression suite.
+              </p>
+              <ul class="tech">
+                <li>C</li>
+                <li>POSIX threads</li>
+                <li>Sockets</li>
+              </ul>
+              <div class="actions">
+                <details>
+                  <summary>
+                    Technical details<span class="sr"> for Concurrent HTTP proxy</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      Built a concurrent HTTP/1.0 proxy that accepts client connections, parses and
+                      forwards GET requests, streams server responses, and serves simultaneous
+                      clients with detached POSIX threads.
+                    </li>
+                    <li>
+                      Implemented robust I/O and error handling for malformed requests, network
+                      failures, SIGPIPE, and resource cleanup; tested correctness and race safety
+                      with a 35-case regression suite.
+                    </li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="memory">
+            <div class="art">
+              <img src="assets/memory.svg" alt="" width="520" height="166" loading="lazy" />
+            </div>
+            <div class="project-text">
+              <div class="job-head">
+                <h3>Dynamic memory allocator</h3>
+                <span class="date">Jun – Jul 2025</span>
+              </div>
+              <p class="desc">
+                I split free blocks into 15 size classes and changed how the allocator finds a fit.
+                Throughput went from about 100 to as many as 6,000 operations per second.
+              </p>
+              <ul class="tech">
+                <li>C</li>
+                <li>Linux</li>
+              </ul>
+              <div class="actions">
+                <details>
+                  <summary>
+                    Technical details<span class="sr"> for Dynamic memory allocator</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      Implemented a 64-bit allocator with 15 segregated free lists, boundary-tag
+                      coalescing, splitting, and better-fit placement, sustaining up to 6,000 ops/s
+                      versus a ~100 ops/s baseline.
+                    </li>
+                    <li>
+                      Raised memory utilization by eliminating allocated-block footers (+9%) and
+                      introducing 16-byte mini blocks (+6%), while preserving 16-byte alignment and
+                      validating heap invariants with a custom checker.
+                    </li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="planner">
+            <div class="art">
+              <img src="assets/planner.svg" alt="" width="520" height="166" loading="lazy" />
+            </div>
+            <div class="project-text">
+              <div class="job-head">
+                <h3>AI day planner</h3>
+                <span class="date">Mar – Apr 2026</span>
+              </div>
+              <p class="desc">
+                The planner checks my calendar, travel times, and the weather before suggesting a
+                schedule. It waits for confirmation before adding events to Google Calendar.
+              </p>
+              <ul class="tech">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>React</li>
+                <li>SQLite</li>
+              </ul>
+              <div class="actions">
+                <details>
+                  <summary>Technical details<span class="sr"> for AI day planner</span></summary>
+                  <ul>
+                    <li>
+                      Built a full-stack scheduling agent with an Anthropic tool-use/ReAct loop,
+                      integrating Google Calendar, weather, task management, and travel-time
+                      services through a FastAPI backend.
+                    </li>
+                    <li>
+                      Developed a React planning interface with live calendar and task views,
+                      constraint-aware scheduling, and real-time replanning as users modify
+                      deadlines, availability, or travel requirements.
+                    </li>
+                  </ul>
+                </details>
+                <a
+                  class="out"
+                  href="https://github.com/yimings996/daypanner_agent"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                    /></svg
+                  >Source</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project" id="predictor">
+            <div class="art">
+              <img src="assets/predictor.svg" alt="" width="520" height="166" loading="lazy" />
+            </div>
+            <div class="project-text">
+              <div class="job-head">
+                <h3>NCAA tournament predictor</h3>
+                <span class="date">Feb – Mar 2026</span>
+              </div>
+              <p class="desc">
+                I trained a gradient-boosted model on 23 seasons of college basketball data. It
+                predicted 70.1% of games correctly in the 2026 men’s tournament.
+              </p>
+              <ul class="tech">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>scikit-learn</li>
+              </ul>
+              <div class="actions">
+                <details>
+                  <summary>
+                    Technical details<span class="sr"> for NCAA tournament predictor</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      Built an end-to-end ML pipeline using team statistics, tournament seeds,
+                      Massey rankings, recent form, and Four Factors features to predict NCAA
+                      Division I tournament outcomes.
+                    </li>
+                    <li>
+                      Trained a gradient-boosted tree model on 2003-2025 data with 3-fold
+                      cross-validation, generated predictions for 72,390 potential matchups, and
+                      achieved 70.1% accuracy on the 2026 men's tournament.
+                    </li>
+                  </ul>
+                </details>
+                <a
+                  class="out"
+                  href="https://github.com/yimings996/March-madness"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                    /></svg
+                  >Source</a
+                >
+              </div>
+            </div>
+          </article>
         </div>
       </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div><p class="eyebrow">Contact</p><h2 id="contact-title">Feel free to reach out.</h2><p class="contact-location"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 8c0 4-6 9-6 9S4 12 4 8a6 6 0 1 1 12 0Z"/><circle cx="10" cy="8" r="2"/></svg>Pittsburgh, Pennsylvania</p></div>
-        <div class="contact-links"><a class="email-link" href="mailto:yimings2@andrew.cmu.edu">yimings2@andrew.cmu.edu <span aria-hidden="true">↗</span></a><p>You can email me about my work, research, or job opportunities.</p><a class="download-link" href="assets/Yiming_Shao_Resume.pdf" download>Download resume <span aria-hidden="true">↓</span><span class="file-format">PDF</span></a></div>
+      <section id="contributions" class="wrap section" aria-labelledby="contributions-title">
+        <h2 id="contributions-title">Selected pull requests</h2>
+        <a
+          class="pull"
+          href="https://github.com/sympy/sympy/pull/29724"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="5" r="2" />
+              <circle cx="6" cy="19" r="2" />
+              <circle cx="18" cy="19" r="2" />
+              <path d="M6 7v10m6-12h3a3 3 0 0 1 3 3v9M15 2l-3 3 3 3" /></svg
+            >SymPy</span
+          ><span>Added tests for parsing trigonometric functions in LaTeX.</span
+          ><span
+            >#29724
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 5h6v6M19 5 9 15" />
+              <path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" /></svg></span
+        ></a>
+        <a
+          class="pull"
+          href="https://github.com/CMU-313/nodebb-spring-26-unpaid-interns/pull/38"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="5" r="2" />
+              <circle cx="6" cy="19" r="2" />
+              <circle cx="18" cy="19" r="2" />
+              <path d="M6 7v10m6-12h3a3 3 0 0 1 3 3v9M15 2l-3 3 3 3" /></svg
+            >NodeBB · CMU team fork</span
+          ><span>Added poll results and controls for instructors to close voting.</span
+          ><span
+            >#38
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 5h6v6M19 5 9 15" />
+              <path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" /></svg></span
+        ></a>
+        <a
+          class="pull"
+          href="https://github.com/CMU-313/nodebb-spring-26-unpaid-interns/pull/24"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="5" r="2" />
+              <circle cx="6" cy="19" r="2" />
+              <circle cx="18" cy="19" r="2" />
+              <path d="M6 7v10m6-12h3a3 3 0 0 1 3 3v9M15 2l-3 3 3 3" /></svg
+            >NodeBB · CMU team fork</span
+          ><span>Built the Redis storage layer for creating, retrieving, and deleting polls.</span
+          ><span
+            >#24
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 5h6v6M19 5 9 15" />
+              <path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" /></svg></span
+        ></a>
+      </section>
+      <section id="skills" class="wrap section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical skills</h2>
+        <div class="skill-row skill-row--languages">
+          <h3 class="skill-category">
+            <span class="category-dot" aria-hidden="true"></span>Languages
+          </h3>
+          <ul class="skill-track">
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/python.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Python</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/rust.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Rust</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/go.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Go</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/cplusplus.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">C / C++</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/java.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Java</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/javascript.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">JavaScript</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <ellipse cx="12" cy="5" rx="7.5" ry="3" />
+                  <path d="M4.5 5v14c0 4 15 4 15 0V5M4.5 12c0 4 15 4 15 0" /></svg></span
+              ><span class="skill-name">SQL</span>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-row skill-row--systems">
+          <h3 class="skill-category">
+            <span class="category-dot" aria-hidden="true"></span>Systems
+          </h3>
+          <ul class="skill-track">
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/linux.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Linux</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/git.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Git</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/docker.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Docker</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/gnubash.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Bash</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="5" rx="1" />
+                  <rect x="3" y="10" width="18" height="5" rx="1" />
+                  <rect x="3" y="17" width="18" height="5" rx="1" />
+                  <path d="M6 5.5h2M6 12.5h2M6 19.5h2" /></svg></span
+              ><span class="skill-name">Slurm</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="4" r="2" />
+                  <circle cx="4" cy="20" r="2" />
+                  <circle cx="12" cy="20" r="2" />
+                  <circle cx="20" cy="20" r="2" />
+                  <path d="M12 6v5M4 18v-7h16v7M12 11v7" /></svg></span
+              ><span class="skill-name">Rayon</span>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-row skill-row--web">
+          <h3 class="skill-category">
+            <span class="category-dot" aria-hidden="true"></span>Web &amp; data
+          </h3>
+          <ul class="skill-track">
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/javascript.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">JavaScript</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/react.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">React</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/fastapi.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">FastAPI</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M3 8h18M8 12l-3 3 3 3M16 12l3 3-3 3M13 11l-2 8" /></svg></span
+              ><span class="skill-name">HTTP APIs</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/sqlite.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">SQLite</span>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-row skill-row--ml">
+          <h3 class="skill-category">
+            <span class="category-dot" aria-hidden="true"></span>ML &amp; AI
+          </h3>
+          <ul class="skill-track">
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/pytorch.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">PyTorch</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/huggingface.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">Transformers</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/numpy.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">NumPy</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/pandas.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">pandas</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><img
+                  src="assets/skill-icons/scikitlearn.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  loading="lazy" /></span
+              ><span class="skill-name">scikit-learn</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true"
+                ><span class="skill-glyph">Q<span class="glyph-sub">L</span></span></span
+              ><span class="skill-name">QLoRA</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="education" class="wrap section" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="school">
+          <div>
+            <div class="job-head">
+              <h3>Carnegie Mellon University</h3>
+              <span class="date">Expected May 2028</span>
+            </div>
+            <p class="org">School of Computer Science (SCS)</p>
+            <p class="desc">
+              B.S. in Artificial Intelligence<br />Additional major in Computational &amp; Applied
+              Mathematics
+            </p>
+            <p class="honors">3.73 / 4.0 GPA <span>·</span> Dean’s List, 5 semesters</p>
+          </div>
+          <div class="aside">
+            <h3>Selected coursework</h3>
+            <p>
+              Computer Systems, Data Structures &amp; Algorithms, Software Engineering, Algorithm
+              Analysis, Functional Programming, Deep Learning, Natural Language Processing.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-body">
+          <div>
+            <div class="mail">
+              <a href="mailto:yimings2@andrew.cmu.edu">yimings2@andrew.cmu.edu</a
+              ><button id="copy" hidden title="Copy email address" aria-label="Copy email address">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="12" height="12" rx="2" />
+                  <path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1" />
+                </svg></button
+              ><span id="notice" role="status"></span>
+            </div>
+            <p>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.5" /></svg
+              >Pittsburgh, Pennsylvania
+            </p>
+            <div class="social">
+              <a
+                class="out"
+                href="https://github.com/yimings996"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                  /></svg
+                >GitHub</a
+              ><a
+                class="out"
+                href="https://www.linkedin.com/in/yiming-shao/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect
+                    width="21"
+                    height="21"
+                    x="1.5"
+                    y="1.5"
+                    rx="2"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <path
+                    fill="var(--bg)"
+                    stroke="none"
+                    d="M5 9h3v10H5zm5 0h3v1.4c.6-1 1.7-1.7 3.1-1.7 3 0 3.4 1.9 3.4 4.5V19h-3v-5.1c0-1.2 0-2.5-1.6-2.5s-1.9 1.3-1.9 2.5V19h-3z"
+                  />
+                  <circle fill="var(--bg)" stroke="none" cx="6.5" cy="5.9" r="1.7" /></svg
+                >LinkedIn</a
+              ><a href="assets/Yiming_Shao_Resume.pdf" download
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" /></svg
+                >Resume</a
+              >
+            </div>
+          </div>
+          <div class="aside">
+            <h3>Outside of work</h3>
+            <p>When I’m away from my computer, I like to travel, read, and play the French horn.</p>
+          </div>
+        </div>
       </section>
     </main>
-    <footer><span>© 2026 Yiming Shao</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
-  </div>
-</body>
+    <footer class="wrap">
+      <span>© Yiming Shao</span
+      ><a
+        class="out"
+        href="https://github.com/yimings996/portfolio"
+        target="_blank"
+        rel="noopener noreferrer"
+        ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+          /></svg
+        >Website source</a
+      ><a href="#top">Back to top</a>
+    </footer>
+  </body>
 </html>
