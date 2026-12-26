@@ -329,6 +329,52 @@
           </div>
         </article>
         <div class="more-projects">
+          <article class="project" id="news-recommender">
+            <div class="project-text">
+              <div class="job-head">
+                <h3>Personalized News Recommendation System</h3>
+                <span class="date">Dec 2026</span>
+              </div>
+              <ul class="project-points">
+                <li>
+                  Built a hybrid news recommender combining MiniLM embeddings and matrix
+                  factorization on 800K+ interactions, outperforming a popularity-based baseline
+                  by 33% in NDCG@5.
+                </li>
+                <li>
+                  Developed a personalized ranking pipeline using ridge regression to adapt
+                  recommendations to individual preferences without retraining the underlying
+                  model, validated through leave-one-out evaluation.
+                </li>
+                <li>
+                  Formulated feed diversification as an integer linear programming problem,
+                  increasing topic coverage by 16.6% while limiting NDCG@5 degradation to 4%
+                  across 3,000 candidate pools.
+                </li>
+              </ul>
+              <div class="project-meta">
+                <ul class="tech">
+                  <li>Python</li>
+                  <li>PyTorch</li>
+                  <li>MiniLM</li>
+                  <li>SciPy</li>
+                </ul>
+                <a
+                  class="out"
+                  href="https://github.com/yimings996/personalized-news-recommender"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                    /></svg
+                  >Source</a
+                >
+              </div>
+            </div>
+          </article>
           <article class="project" id="proxy">
             <div class="project-text">
               <div class="job-head">

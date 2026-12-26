@@ -399,6 +399,12 @@ details li::marker,
   gap: 36px 46px;
   align-items: start;
 }
+#news-recommender {
+  grid-column: 1 / -1;
+}
+#news-recommender .project-points {
+  max-width: 100%;
+}
 .project-text {
   padding-top: 28px;
   border-top: 1px solid var(--rule);
