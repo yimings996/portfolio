@@ -1,10 +1,10 @@
 # Yiming Shao · Portfolio
 
-My personal site, built with HTML, CSS, and vanilla JavaScript. It includes a small Raft simulator, a procedurally generated landscape, and links to my engineering work.
+My personal site, built with HTML, CSS, and vanilla JavaScript. It includes a small Raft simulator and links to my engineering work.
 
 [Résumé](dist/assets/Yiming_Shao_Resume.pdf) · [Go implementation of Raft](https://github.com/yimings996/raft-key-value-store/blob/master/src/github.com/cmu440/raft/raft.go) · [LinkedIn](https://www.linkedin.com/in/yiming-shao/)
 
-![Homepage with the point-cloud landscape](docs/homepage.jpg)
+![Portfolio homepage](docs/homepage.jpg)
 
 ## Run locally
 
@@ -30,8 +30,6 @@ Run the tests with Node.js 20 or newer.
 node --test test/cluster.test.mjs
 ```
 
-## How the terrain works
-
-[The renderer](dist/hero.js) samples a height field from front to back. It keeps a skyline for each column to hide points behind nearer ridges. Resizing rebuilds the cached terrain. During animation, a narrow band of contours lights up across that surface. Motion pauses offscreen and respects reduced-motion preferences.
+## Assets
 
 [Inter](dist/assets/inter-OFL.txt) and [IBM Plex Mono](dist/assets/plex-OFL.txt) are served locally. See the [icon credits](dist/assets/skill-icons/ATTRIBUTION.txt) for third-party assets.

@@ -204,7 +204,7 @@ nav a {
 }
 .hero-inner {
   position: relative;
-  min-height: clamp(478px, 39.8vw, 565px);
+  min-height: clamp(430px, 36vw, 510px);
   display: flex;
   align-items: center;
   padding-block: 64px;
@@ -261,46 +261,11 @@ h1 span,
   width: 20px;
   height: 20px;
 }
-.landscape {
-  position: absolute;
-  left: 32%;
-  right: calc((100% - 100vw) / 2);
-  top: 0;
-  bottom: 0;
+.ribbon {
+  width: 42%;
+  height: auto;
+  margin-left: auto;
   pointer-events: none;
-  mask-image: linear-gradient(to right, transparent, #0004 17%, #000 41%);
-}
-#terrain {
-  width: 100%;
-  height: 100%;
-  display: block;
-  mask-image: linear-gradient(transparent 0%, black 15%, black 80%, transparent 101%);
-}
-#motion-toggle {
-  position: absolute;
-  right: 0;
-  bottom: 24px;
-  z-index: 2;
-  color: #bbc8eb;
-  background: #0c111dcc;
-  width: 36px;
-  height: 36px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #8697c150;
-  border-radius: 50%;
-}
-#motion-toggle:hover {
-  background: #1f2940;
-  color: white;
-}
-#motion-toggle svg {
-  stroke-width: 2;
-  width: 17px;
-}
-#motion-toggle:not(.paused) path + path,
-#motion-toggle.paused path:first-child {
-  display: none;
 }
 .section {
   padding-block: 63px;
@@ -676,9 +641,6 @@ footer span {
   .hero-inner {
     min-height: 430px;
   }
-  .landscape {
-    left: 37%;
-  }
   .social {
     gap: 18px;
   }
@@ -750,7 +712,8 @@ footer span {
   }
   .hero-inner {
     display: block;
-    padding: 47px 0 0;
+    padding: 47px 0;
+    min-height: 0;
   }
   .hero-copy {
     width: 100%;
@@ -779,18 +742,8 @@ footer span {
     width: 18px;
     height: 18px;
   }
-  .landscape {
-    position: relative;
-    inset: auto;
-    width: 125%;
-    margin: -15px -12.5% 0;
-    height: clamp(206px, 58vw, 305px);
-    mask-image: none;
-  }
-  #motion-toggle {
-    bottom: 12px;
-    width: 32px;
-    height: 32px;
+  .ribbon {
+    display: none;
   }
   .section {
     padding-block: 42px;
@@ -905,7 +858,7 @@ footer span {
     color-scheme: light;
   }
   header,
-  .landscape,
+  .ribbon,
   button,
   .raft-demo,
   footer,
